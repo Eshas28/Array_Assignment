@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=, initial-scale=1.0" />
+    <title>Search in an Array</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f2f2f2;
+        padding: 30px;
+      }
+
+      .container {
+        background-color: white;
+        padding: 25px;
+        border: 1px solid lightgray;
+        border-radius: 8px;
+        max-width: 600px;
+      }
+
+      input {
+        padding: 8px;
+      }
+
+      button {
+        background-color: #007bff;
+        color: white;
+        border: none;
+        padding: 8px 12px;
+        border-radius: 5px;
+        cursor: pointer;
+      }
+
+      button:hover {
+        background-color: #0056b3;
+      }
+
+      #arrayList {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 20px;
+      }
+
+      span {
+        padding: 10px;
+        background-color: lightgray;
+        border-radius: 5px;
+      }
+
+      .highlight {
+        background-color: lightgreen;
+        font-weight: bold;
+      }
+
+      #result {
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h2>Search in an Array</h2>
+
+      <input type="text" id="searchInput" placeholder="Enter a car name" />
+      <button onclick="searchArray()">Search</button>
+      <div id="arrayList"></div>
+      <p id="result"></p>
+    </div>
+    <script src="script3.js"></script>
+  </body>
+</html>

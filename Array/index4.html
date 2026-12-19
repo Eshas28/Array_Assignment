@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Even and Odd Number Filter</title>
+    <style>
+        body {
+    font-family: Arial, sans-serif;
+    padding: 30px;
+}
+
+input {
+    padding: 8px;
+    width: 60%;
+}
+
+button {
+    padding: 10px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.even {
+    background-color: green;
+}
+
+.odd {
+    background-color: orange;
+}
+
+.clear {
+    background-color: red;
+}
+
+.box {
+    border: 1px solid #007bff;
+    border-radius: 5px;
+    margin-top: 20px;
+    overflow: hidden;
+}
+
+h3 {
+    background-color: #007bff;
+    color: white;
+    margin: 0;
+    padding: 10px;
+}
+
+.box p {
+    padding: 10px;
+}
+
+.container {
+    display: flex;
+    gap: 15px;
+}
+
+.evenBox, .oddBox {
+    width: 50%;
+}
+
+.evenBox h3 {
+    background-color: green;
+}
+
+.oddBox h3 {
+    background-color: orange;
+}
+
+.evenBox {
+    border-color: green;
+}
+
+.oddBox {
+    border-color: orange;
+}
+
+#error {
+    color: red;
+}
+    </style>
+</head>
+<body>
+
+    <h2>Even and Odd Number Filter</h2>
+
+    <input type="number" id="numInput" placeholder="Enter a number">
+    <button onclick="addNumber()">Add Number</button>
+
+    <p id="error"></p>
+
+    <button class="even" onclick="showEven()">Show Even</button>
+    <button class="odd" onclick="showOdd()">Show Odd</button>
+    <button class="clear" onclick="clearArray()">Clear</button>
+
+    <div class="box">
+        <h3>Original Array</h3>
+        <p id="original"></p>
+    </div>
+
+    <div class="container">
+        <div class="box evenBox">
+            <h3>Even Numbers</h3>
+            <p id="evenResult"></p>
+        </div>
+
+        <div class="box oddBox">
+            <h3>Odd Numbers</h3>
+            <p id="oddResult"></p>
+        </div>
+    </div>
+
+    <script src="script4.js"></script>
+</body>
+</html>
